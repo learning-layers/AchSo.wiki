@@ -31,7 +31,9 @@
 
 6. **The invited user clicks a confirmation link in the email.**
 
-   That user is taken to a web page that prompts the backend to connect to SSS and add them to the previously created group (circle).
+   That user is taken to a web page. The web page logs the user in using OpenID Connect.
+
+   When logged in, the page prompts the backend to connect to SSS and add the user to the previously created group (circle).
 
 7. **The videos shared with the group will be accessible to all users in that group.**
 
