@@ -19,19 +19,19 @@
 
 4. **The user invites someone by typing in their email address.**
 
-   Ach So will connect to the `Ach So backend` (not yet implemented) using OpenID Connect.
+   Ach So will connect to the `Ach So backend` (not yet implemented) using OpenID Connect. Tokens are passed according to the spec, using the `Authorization: Bearer ...` header.
 
    It will then ask the backend to invite the specified user.
 
 5. **Ach So backend will send a confirmation email to the given address.**
 
-   It will also authenticate to SSS using the client's OpenID Connect credentials, and create the group, using SSS circles.
+   It will also authenticate to SSS using the client's OpenID Connect credentials, and create the group, using SSS circles. Tokens are passed according to the spec, using the `Authorization: Bearer ...` header.
 
    Before invitations are confirmed, the invited user won't be added to the circle. The only user added to the circle right away is its creator.
 
 6. **The invited user clicks a confirmation link in the email.**
 
-   That user is taken to a web page. The web page logs the user in using OpenID Connect.
+   That user is taken to a web page. The web page logs the user in using OpenID Connect code flow.
 
    When logged in, the page prompts the backend to connect to SSS and add the user to the previously created group (circle).
 
