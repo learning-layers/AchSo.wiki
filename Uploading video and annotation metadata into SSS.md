@@ -20,7 +20,7 @@
     We can safely assume that the author is the user that created the video,
     since sharing will be implemented via *circles* (`groups`). A video can
     belong to many circles.
-   - dtheiler: author gets created yes; whether assuming the author to be the creator of the video turns out to be true depends on whether the user who created the video adds the video to respective collection as well
+   - dtheiler: author gets created yes; whether assuming the author to be the creator of the video turns out to be true depends on whether the user who created the video adds the video to respective collection or circle/group as well; an entity can belong to more than one group/circle
 
   - A video entry has *sub-entries* for each of its annotations. An annotation
     entry has, once again, an ID (`annotation_key`, this is new and NYI) and a
