@@ -32,7 +32,7 @@ SQLite DB
 XML metadata file
 -----------------
 
-> Contains video metadata and annotation data for a video in a single MPEG-7
+> Contains video metadata and annotation data for a video in a single MPEG‑7
 > compliant XML file.
 
 ### SemanticVideo
