@@ -170,7 +170,7 @@ Current (still incomplete) proposal for XML metadata:
           </Classification>
         </CreationInformation>
 
-        <SpatioTemporalDecomposition gap="true" overlap="false">
+        <SpatioTemporalDecomposition gap="true" overlap="true">
           <!-- Segments for each annotation (still TBD) -->
         </SpatioTemporalDecomposition>
       </AudioVisual>
