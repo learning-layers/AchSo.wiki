@@ -55,7 +55,7 @@ The manifest file is a plain ol’ JSON file. The format is pretty self-explanat
 }
 ```
 
-The URIs in the manifest can be either local or remote. Supported schemes are:
+The URIs in the manifest can be either local or remote; it’s possible to load videos purely from a manifest file. The supported schemes are:
 
 - `file`
 - `content` (an Android-specific local scheme)
