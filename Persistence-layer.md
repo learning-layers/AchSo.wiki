@@ -74,7 +74,7 @@ Exporting videos
 
 Videos can be exported as `.achso` files that are just regular `.zip` files. They contain at least the manifest at the root of the archive.
 
-It is expected that the manifest has the same base name as the archive itself.
+It is recommended that the manifest is the only `.json` file at the root of the archive. If this is not the case, the parser should look for a `.json` file with the same base name as the archive itself.
 
 If streaming is desired, the following requirements must be fulfilled:
 
