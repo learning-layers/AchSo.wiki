@@ -68,3 +68,15 @@ How videos are loaded
 When Ach so! is first started, it scans its `DCIM/Ach so!` directory for any JSON files. It reads the JSON manifest files and deserialises a subset of the data into partial video objects that are then cached in memory.
 
 When more data is needed, annotations for example, Ach so! parses a complete representation from the manifest file. This is not cached.
+
+Exporting videos
+----------------
+
+Videos can be exported as `.achso` files that are just regular `.zip` files. They contain at least the manifest at the root of the archive.
+
+It is expected that the manifest has the same base name as the archive itself.
+
+If streaming is desired, the following requirements must be fulfilled:
+
+1. The manifest is the first entry in the archive.
+2. The archive is uncompressed, i.e. the compression method is `STORE`.
